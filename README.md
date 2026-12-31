@@ -1,46 +1,26 @@
-<a href="https://github.com/sahilansari0002/rehan"><img src="docs/readme-hero.svg" width="100%" alt="Rehan — A full-stack project with separate frontend and backend folders."></a>
+<a name="overview"></a>
+<img src="docs/readme-hero.svg" width="100%" alt="Rehan · Portfolio and API · React · FastAPI · MongoDB">
 
-<p align="center">
-  <a href="#about">About</a> &nbsp; ✦ &nbsp;
-  <a href="#inside">Inside the project</a> &nbsp; ✦ &nbsp;
-  <a href="#setup">Local setup</a> &nbsp; ✦ &nbsp;
-  <a href="https://www.linkedin.com/in/sahilansari0002/">LinkedIn ↗</a>
-</p>
+<p align="center"><a href="https://sahil-ali-java-portfolio.compassionatehorn32.chatgpt.site"><strong>Portfolio ↗</strong></a> &nbsp; ✦ &nbsp; <a href="https://www.linkedin.com/in/sahilansari0002/"><strong>LinkedIn ↗</strong></a></p>
 
-<a name="about"></a>
+**Rehan** · A React portfolio includes dedicated About, Projects and Contact routes. A separate FastAPI service exposes status records backed by MongoDB.
 
-## 01. About
+| Explore | What to look for |
+| :--- | :--- |
+| [`App.js`](frontend/src/App.js) | Review the page routes. |
+| [`mockData.js`](frontend/src/data/mockData.js) | Inspect the sample content. |
+| [`server.py`](backend/server.py) | Check the status endpoints and database configuration. |
 
-**Rehan** — A full-stack project with separate frontend and backend folders.
-
-Built and maintained by [Sahil Ali](https://github.com/sahilansari0002), Full Stack Java Developer (Java · Spring Boot · React.js · PostgreSQL), open to work in India, the UAE and remote.
-
-<a name="inside"></a>
-
-## 02. Inside the project
-
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-0b100e?style=for-the-badge&logoColor=c6f24e" alt="JavaScript">
-</p>
-
-- **Repository:** [rehan](https://github.com/sahilansari0002/rehan)
-- **Tech stack:** JavaScript
-- **Live site:** not published from this repository
-
-<a name="setup"></a>
-
-## 03. Run locally
+## Run locally
 
 ```sh
 git clone https://github.com/sahilansari0002/rehan.git
 cd rehan
+cd frontend
+npm install
+npm start
 ```
 
+For the optional status API, open a second terminal in `backend`. Use a Python virtual environment, install `requirements.txt`, set `MONGO_URL` and `DB_NAME` for a local database and run `uvicorn server:app --reload`.
 
-<a href="https://www.linkedin.com/in/sahilansari0002/"><img src="docs/readme-connect.svg" width="100%" alt="Let's connect on LinkedIn"></a>
-
-<p align="center">
-  <a href="https://github.com/sahilansari0002">Sahil Ali on GitHub</a> &nbsp; ✦ &nbsp;
-  <a href="https://sahilportfolios.netlify.app/">Portfolio</a> &nbsp; ✦ &nbsp;
-  <a href="#about">Back to top ↑</a>
-</p>
+<a href="https://www.linkedin.com/in/sahilansari0002/"><img src="docs/readme-connect.svg" width="100%" alt="Connect with Sahil Ali on LinkedIn"></a>
