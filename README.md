@@ -13,12 +13,14 @@
 
 ## Run locally
 
+Use Yarn Classic 1.22.22 for the frontend, as pinned in [package.json](frontend/package.json).
+
 ```sh
 git clone https://github.com/sahilansari0002/rehan.git
 cd rehan
 cd frontend
-npm install
-npm start
+yarn install --frozen-lockfile
+yarn start
 ```
 
 For the optional status API, open a second terminal in `backend`. Use a Python virtual environment, install `requirements.txt`, set `MONGO_URL` and `DB_NAME` for a local database and run `uvicorn server:app --reload`.
